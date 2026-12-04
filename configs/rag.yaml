@@ -1,0 +1,21 @@
+embedding_model: BAAI/bge-m3
+reranker_model: BAAI/bge-reranker-v2-m3
+model_name: Qwen/Qwen3-4B
+raw_dir: data/raw
+index_dir: data/index
+chunk_size: 512
+chunk_overlap: 64
+embedding_batch_size: 8
+dense_top_k: 30
+sparse_top_k: 30
+fusion_top_k: 20
+rrf_k: 60
+rerank_top_k: 5
+rerank_batch_size: 8
+# Raw cross-encoder logits; calibrate on development data.
+relevance_threshold: 0.0
+max_context_tokens: 4096
+max_new_tokens: 512
+temperature: 0.0
+load_in_4bit: true
+device_map: auto

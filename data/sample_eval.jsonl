@@ -1,0 +1,3 @@
+{"id": "dtls-name", "question": "Which protocol version is specified by RFC 9147?", "reference_answer": "DTLS 1.3.", "source_doc_id": "rfc9147", "source_url": "https://www.rfc-editor.org/rfc/rfc9147.txt", "relevant_chunk_ids": []}
+{"id": "dtls-base", "question": "DTLS 1.3 is based on which TLS version?", "reference_answer": "TLS 1.3.", "source_doc_id": "rfc9147", "source_url": "https://www.rfc-editor.org/rfc/rfc9147.txt", "relevant_chunk_ids": []}
+{"id": "x509", "question": "What two PKI objects does RFC 5280 profile?", "reference_answer": "X.509 certificates and certificate revocation lists (CRLs).", "source_doc_id": "rfc5280", "source_url": "https://www.rfc-editor.org/rfc/rfc5280.txt", "relevant_chunk_ids": []}
